@@ -1,0 +1,57 @@
+name: Documentation
+description: Missing, unclear, outdated, or incorrect documentation
+labels: ["type:docs", "status:needs-triage"]
+title: "docs: <short description>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for any docs problem: missing pages, wrong examples, outdated guides, broken links, unclear explanations.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of docs problem
+      options:
+        - Missing documentation
+        - Outdated content
+        - Incorrect example or code snippet
+        - Unclear explanation
+        - Broken link
+        - Typo or grammar
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: URL, file path, or doc title where the problem lives.
+      placeholder: docs/getting-started.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is wrong, missing, or unclear?
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix
+      description: How would you fix it? Optional, but very welcome.
+    validations:
+      required: false

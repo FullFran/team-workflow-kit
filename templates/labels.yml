@@ -1,0 +1,76 @@
+# Team default labels — applied to any repo bootstrapped with team-bootstrap.sh
+#
+# Format is compatible with `gh label create` (parsed by team-bootstrap.sh) and
+# also with the popular GitHub Action `EndBug/label-sync` if you ever wire one
+# up. Each entry has: name, description, color (hex without #).
+#
+# Override per repo by editing .github/labels.yml in the target repo or by
+# editing .agents/team-conventions.md (which the skills will read at runtime).
+
+# --- Type ----------------------------------------------------------------
+- name: "type:bug"
+  description: "Something does not work as expected"
+  color: "d73a4a"
+
+- name: "type:feature"
+  description: "A brand new capability"
+  color: "0e8a16"
+
+- name: "type:enhancement"
+  description: "Improvement to an existing capability"
+  color: "a2eeef"
+
+- name: "type:docs"
+  description: "Documentation only"
+  color: "0075ca"
+
+- name: "type:tech-debt"
+  description: "Code that works but should be improved"
+  color: "fbca04"
+
+- name: "type:chore"
+  description: "Tooling, CI, build, dependencies, housekeeping"
+  color: "cfd3d7"
+
+# --- Priority ------------------------------------------------------------
+- name: "priority:high"
+  description: "Pick this up next"
+  color: "b60205"
+
+- name: "priority:medium"
+  description: "Important but not blocking"
+  color: "fbca04"
+
+- name: "priority:low"
+  description: "Nice to have"
+  color: "c2e0c6"
+
+# --- Status --------------------------------------------------------------
+- name: "status:needs-triage"
+  description: "Auto-applied on creation, awaiting maintainer review"
+  color: "ededed"
+
+- name: "status:in-progress"
+  description: "Someone is actively working on this"
+  color: "1d76db"
+
+- name: "status:blocked"
+  description: "Cannot move forward, see comments"
+  color: "5319e7"
+
+- name: "status:approved"
+  description: "Triaged and accepted for implementation (PRs may be opened)"
+  color: "0e8a16"
+
+# --- Specials ------------------------------------------------------------
+- name: "breaking-change"
+  description: "Introduces an incompatible API or behavior change"
+  color: "b60205"
+
+- name: "good-first-issue"
+  description: "Good for newcomers"
+  color: "7057ff"
+
+- name: "help-wanted"
+  description: "Extra attention needed"
+  color: "008672"

@@ -1,0 +1,59 @@
+name: Tech debt
+description: Code that works but should be improved (refactor, dead code, fragile area)
+labels: ["type:tech-debt", "status:needs-triage"]
+title: "refactor: <area>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to surface code that **works today but is a liability** — fragile abstractions, tangled dependencies, dead code, missing tests, etc. The point is to make the cost visible so the team can prioritize it.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+        - label: This is NOT user-facing — for bugs or features use the other templates
+          required: true
+
+  - type: textarea
+    id: area
+    attributes:
+      label: Affected area
+      description: Files, modules, services. Be specific.
+    validations:
+      required: true
+
+  - type: textarea
+    id: smell
+    attributes:
+      label: What is wrong
+      description: Describe the smell concretely. Avoid generic words like "bad design" — say what makes it hard to work with.
+    validations:
+      required: true
+
+  - type: textarea
+    id: cost
+    attributes:
+      label: Cost of leaving it
+      description: What does this debt cost us today? Slower features, more bugs, onboarding pain, etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: How would you address it? Optional but useful for triage.
+    validations:
+      required: false
+
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk if untouched
+      description: Worst-case scenario if we never fix this.
+    validations:
+      required: false

@@ -1,0 +1,50 @@
+name: Enhancement
+description: Improve something that already works
+labels: ["type:enhancement", "status:needs-triage"]
+title: "feat: improve <area>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for **improvements** to existing capabilities (better UX, performance, ergonomics). For brand new capabilities use *Feature request*.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+        - label: This improves something that already exists
+          required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current behavior
+      description: How does it work today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Proposed improvement
+      description: What should change and why?
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected impact
+      description: Who benefits, how much, and how do we measure success?
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+    validations:
+      required: false
